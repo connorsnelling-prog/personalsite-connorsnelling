@@ -316,7 +316,7 @@
 
     .stats {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 24px;
     }
 
@@ -584,7 +584,8 @@
       .about-tag { font-size: 13px; padding: 5px 12px; }
       .skills-list { grid-template-columns: repeat(3, 1fr); gap: 8px; }
       .skill-tag { font-size: 12px; padding: 7px 8px; }
-      .stats { gap: 8px; }
+      .stats { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+      .stat-desktop { display: none; }
       .stat-val { font-size: 18px; }
       .stat-lbl { font-size: 10px; }
       .exp-title { font-size: 14px; }
@@ -684,6 +685,10 @@
       <div>
         <div class="stat-val">£6m+</div>
         <div class="stat-lbl">Ad spend managed</div>
+      </div>
+      <div class="stat-desktop">
+        <div class="stat-val">30+</div>
+        <div class="stat-lbl">Clients managed</div>
       </div>
       <div>
         <div class="stat-val" style="font-family:'DM Mono',monospace">∞</div>
